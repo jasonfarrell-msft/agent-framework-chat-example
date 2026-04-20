@@ -1,0 +1,14 @@
+{
+  "analyticsWorkspaces": "log-",
+  "appServicePlans": "plan-",
+  "appServices": "app-",
+  "applicationInsights": "appi-",
+  "cognitiveServicesAccounts": "ais-",
+  "containerAppsEnvironments": "cae-",
+  "containerApps": "ca-",
+  "containerRegistries": "cr",
+  "documentDbDatabaseAccounts": "cosmos-",
+  "functionApps": "func-",
+  "managedIdentityUserAssignedIdentities": "id-",
+  "storageAccounts": "st"
+}
